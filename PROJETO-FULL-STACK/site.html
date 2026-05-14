@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PAC-MAN — Projeto FEI</title>
+
+    <!-- Fonte retrô do Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Arquivo de estilos separado -->
+    <link rel="stylesheet" href="site.css" />
+  </head>
+
+  <body>
+
+    <!-- ============================================================
+         CABEÇALHO — título e subtítulo estilo arcade
+    ============================================================ -->
+    <header class="cabecalho">
+      <h1 class="cabecalho-titulo">PAC-MAN</h1>
+      <p class="cabecalho-subtitulo">Projeto de Desenvolvimento Web — 1º Semestre</p>
+    </header>
+
+    <!-- ============================================================
+         SEÇÃO PRINCIPAL — card do jogo com botão de jogar
+    ============================================================ -->
+    <main>
+
+      <section class="secao-jogo">
+
+        <!-- Card que contém todas as informações do jogo -->
+        <div class="card-jogo">
+
+          <!-- Preview do jogo (substitua o src pela imagem real depois) -->
+          <img
+            class="card-jogo-imagem"
+            src="pac.png"
+            alt="Preview do jogo Pac-Man"
+          />
+
+          <!-- Nome do jogo -->
+          <h2 class="card-jogo-titulo">PAC-MAN</h2>
+
+          <!-- Descrição curta -->
+          <p class="card-jogo-descricao">
+            Versão clássica do Pac-Man desenvolvida em HTML, CSS e JavaScript.
+            Colete todas as bolinhas, fuja dos fantasmas e use os power-ups
+            para virar o jogo!
+          </p>
+
+          <!-- Botão que leva ao jogo (altere o href para o link real) -->
+          <a class="btn-jogar" href="#">▶ JOGAR AGORA</a>
+
+        </div>
+
+      </section>
+
+      <!-- ==========================================================
+           SEÇÃO PARTICIPANTES — cards com foto, nome e RA
+      ========================================================== -->
+      <section class="secao-participantes">
+
+        <h2 class="secao-titulo">👾 Participantes</h2>
+
+        <!-- Grade com os cards dos integrantes -->
+        <div class="participantes-grade">
+
+          <!-- Card do participante 1 -->
+          <div class="card-participante">
+            <!-- Substitua o src pela foto real depois -->
+            <img
+              class="card-participante-foto"
+              src="WhatsApp Image 2026-05-14 at 15.16.17.jpeg"
+              alt="Foto de Lucas Boy Gomes"
+            />
+            <h3 class="card-participante-nome">Lucas Boy Gomes</h3>
+            <p class="card-participante-ra">RA: 52.126.005-9</p>
+          </div>
+
+          <!-- Card do participante 2 -->
+          <div class="card-participante">
+            <img
+              class="card-participante-foto"
+              src="image.png"
+              alt="Foto de Samuel Munerato Tonon"
+            />
+            <h3 class="card-participante-nome">Samuel Munerato Tonon</h3>
+            <p class="card-participante-ra">RA: 52.126.003-4</p>
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- ==========================================================
+           SEÇÃO SOBRE O JOGO — objetivo, controles e explicação
+      ========================================================== -->
+      <section class="secao-sobre">
+
+        <h2 class="secao-titulo">🕹️ Sobre o Jogo</h2>
+
+        <!-- Grade com os três blocos de informação -->
+        <div class="sobre-grade">
+
+          <!-- Bloco 1: objetivo -->
+          <div class="sobre-card">
+            <h3 class="sobre-card-titulo">🎯 Objetivo</h3>
+            <p>
+              Guie o Pac-Man pelo labirinto e colete todas as bolinhas
+              sem ser capturado pelos fantasmas. Coletar a bolinha grande
+              (power-up) deixa os fantasmas vulneráveis por alguns segundos —
+              aproveite para comê-los e ganhar pontos extras!
+            </p>
+          </div>
+
+          <!-- Bloco 2: controles -->
+          <div class="sobre-card">
+            <h3 class="sobre-card-titulo">⌨️ Controles</h3>
+            <ul class="sobre-lista">
+              <li>⬆️ Seta para cima — mover para cima</li>
+              <li>⬇️ Seta para baixo — mover para baixo</li>
+              <li>⬅️ Seta para esquerda — mover para esquerda</li>
+              <li>➡️ Seta para direita — mover para direita</li>
+              <li>🔤 W A S D — alternativa às setas</li>
+              <li>⏸️ P ou Espaço — pausar o jogo</li>
+            </ul>
+          </div>
+
+          <!-- Bloco 3: sobre o Pac-Man -->
+          <div class="sobre-card">
+            <h3 class="sobre-card-titulo">📖 História</h3>
+            <p>
+              Pac-Man é um dos jogos mais icônicos da história dos videogames,
+              criado pela Namco em 1980. O personagem amarelo em formato de
+              pizza se tornou símbolo da cultura pop e dos arcades dos anos 80.
+              Nossa versão foi desenvolvida do zero usando apenas tecnologias
+              web básicas.
+            </p>
+          </div>
+
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- ============================================================
+         RODAPÉ — informações da faculdade e da turma
+    ============================================================ -->
+    <footer class="rodape">
+      <p class="rodape-escola">Centro Universitário FEI</p>
+      <p class="rodape-info">Desenvolvimento Web • 1º Semestre • 2025</p>
+    </footer>
+
+  </body>
+</html>

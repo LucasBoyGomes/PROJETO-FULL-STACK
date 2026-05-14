@@ -1,0 +1,337 @@
+/* ================================================================
+   site.css — Estilos do site de apresentação do Pac-Man
+   Projeto de Desenvolvimento Web — 1º Semestre — FEI
+================================================================ */
+
+
+/* ----------------------------------------------------------------
+   CONFIGURAÇÕES GERAIS
+   Aplica estilos base para toda a página
+---------------------------------------------------------------- */
+
+/* Remove margens e bordas padrão do navegador */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilo do corpo da página */
+body {
+  background-color: #0a0a0f;   /* fundo bem escuro, quase preto */
+  color: #ffffff;               /* texto branco por padrão */
+  font-family: 'Roboto', sans-serif;
+  line-height: 1.7;
+}
+
+/* Classe reutilizável para títulos de seção */
+.secao-titulo {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 1rem;
+  color: #FFD700;               /* amarelo Pac-Man */
+  text-align: center;
+  margin-bottom: 40px;
+  letter-spacing: 2px;
+}
+
+
+/* ----------------------------------------------------------------
+   CABEÇALHO
+   Parte do topo com título e subtítulo estilo arcade
+---------------------------------------------------------------- */
+
+.cabecalho {
+  background-color: #0d0d1a;   /* um tom levemente diferente do fundo */
+  border-bottom: 2px solid #FFD700;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+/* Título principal em fonte arcade */
+.cabecalho-titulo {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 2.5rem;
+  color: #FFD700;
+  /* sombra amarela suave para efeito neon */
+  text-shadow: 0 0 20px #FFD70088;
+  letter-spacing: 8px;
+  margin-bottom: 16px;
+}
+
+/* Subtítulo menor abaixo do título */
+.cabecalho-subtitulo {
+  font-size: 0.95rem;
+  color: #aaaaaa;               /* cinza claro */
+  letter-spacing: 1px;
+}
+
+
+/* ----------------------------------------------------------------
+   SEÇÃO DO JOGO
+   Card central com preview, descrição e botão de jogar
+---------------------------------------------------------------- */
+
+.secao-jogo {
+  padding: 70px 20px;
+  display: flex;
+  justify-content: center;      /* centraliza o card na tela */
+}
+
+/* Card do jogo */
+.card-jogo {
+  background-color: #12121f;   /* fundo escuro do card */
+  border: 1px solid #FFD70044; /* borda amarela semitransparente */
+  border-radius: 16px;
+  padding: 40px;
+  max-width: 520px;
+  width: 100%;
+  text-align: center;
+
+  /* sombra dourada suave */
+  box-shadow: 0 0 40px #FFD70022;
+
+  /* transição para o efeito hover */
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Efeito hover no card: leve elevação */
+.card-jogo:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 60px #FFD70044;
+}
+
+/* Imagem de preview do jogo */
+.card-jogo-imagem {
+  width: 100%;
+  border-radius: 10px;
+  border: 2px solid #FFD70033;
+  margin-bottom: 24px;
+
+  /* se a imagem não existir, mostra um espaço mínimo */
+  min-height: 200px;
+  object-fit: cover;
+  background-color: #0a0a14;
+}
+
+/* Nome do jogo dentro do card */
+.card-jogo-titulo {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 1.1rem;
+  color: #FFD700;
+  margin-bottom: 16px;
+  letter-spacing: 4px;
+}
+
+/* Descrição curta do jogo */
+.card-jogo-descricao {
+  color: #cccccc;
+  font-size: 0.9rem;
+  margin-bottom: 30px;
+}
+
+/* Botão "Jogar Agora" */
+.btn-jogar {
+  display: inline-block;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.75rem;
+  color: #0a0a0f;               /* texto escuro sobre fundo amarelo */
+  background-color: #FFD700;
+  padding: 14px 30px;
+  border-radius: 8px;
+  text-decoration: none;        /* remove o sublinhado do link */
+  letter-spacing: 2px;
+
+  /* transição suave no hover */
+  transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+/* Efeito hover no botão */
+.btn-jogar:hover {
+  background-color: #ffe94d;    /* amarelo um pouco mais claro */
+  transform: scale(1.05);       /* leve aumento de tamanho */
+  box-shadow: 0 0 20px #FFD70088;
+}
+
+
+/* ----------------------------------------------------------------
+   SEÇÃO DE PARTICIPANTES
+   Cards com foto, nome e RA dos integrantes
+---------------------------------------------------------------- */
+
+.secao-participantes {
+  padding: 60px 20px;
+  background-color: #0d0d1a;   /* fundo levemente diferente para separar visualmente */
+}
+
+/* Grade que organiza os cards lado a lado */
+.participantes-grade {
+  display: flex;
+  justify-content: center;
+  gap: 30px;                    /* espaço entre os cards */
+  flex-wrap: wrap;              /* quebra para a linha de baixo em telas pequenas */
+}
+
+/* Card individual de cada participante */
+.card-participante {
+  background-color: #12121f;
+  border: 1px solid #FFD70033;
+  border-radius: 14px;
+  padding: 30px 24px;
+  text-align: center;
+  width: 220px;
+
+  /* transição para o hover */
+  transition: transform 0.3s, border-color 0.3s;
+}
+
+/* Hover no card do participante */
+.card-participante:hover {
+  transform: translateY(-5px);
+  border-color: #FFD700;        /* borda amarela mais visível no hover */
+}
+
+/* Foto do participante */
+.card-participante-foto {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;           /* foto circular */
+  object-fit: cover;
+  border: 3px solid #FFD700;
+  margin-bottom: 16px;
+
+  /* fundo escuro caso a imagem não exista */
+  background-color: #1e1e30;
+}
+
+/* Nome do participante */
+.card-participante-nome {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+/* RA/RM do participante */
+.card-participante-ra {
+  font-size: 0.8rem;
+  color: #FFD700;
+  letter-spacing: 1px;
+}
+
+
+/* ----------------------------------------------------------------
+   SEÇÃO SOBRE O JOGO
+   Três cards com objetivo, controles e história
+---------------------------------------------------------------- */
+
+.secao-sobre {
+  padding: 70px 20px;
+  max-width: 1100px;
+  margin: 0 auto;               /* centraliza a seção na tela */
+}
+
+/* Grade com os três blocos */
+.sobre-grade {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 colunas iguais */
+  gap: 24px;
+}
+
+/* Card individual de cada bloco de informação */
+.sobre-card {
+  background-color: #12121f;
+  border: 1px solid #FFD70033;
+  border-radius: 14px;
+  padding: 28px 24px;
+
+  transition: border-color 0.3s;
+}
+
+/* Hover no card sobre */
+.sobre-card:hover {
+  border-color: #FFD70088;
+}
+
+/* Título dentro do card sobre */
+.sobre-card-titulo {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.65rem;
+  color: #FFD700;
+  margin-bottom: 16px;
+  letter-spacing: 1px;
+}
+
+/* Texto corrido dentro do card sobre */
+.sobre-card p {
+  font-size: 0.88rem;
+  color: #cccccc;
+}
+
+/* Lista de controles */
+.sobre-lista {
+  list-style: none;             /* remove os marcadores padrão */
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Cada item da lista */
+.sobre-lista li {
+  font-size: 0.85rem;
+  color: #cccccc;
+}
+
+
+/* ----------------------------------------------------------------
+   RODAPÉ
+   Informações da escola e da turma
+---------------------------------------------------------------- */
+
+.rodape {
+  background-color: #0d0d1a;
+  border-top: 2px solid #FFD70033;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+/* Nome da escola */
+.rodape-escola {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.6rem;
+  color: #FFD700;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+/* Informações de matéria, turma e ano */
+.rodape-info {
+  font-size: 0.82rem;
+  color: #666666;
+}
+
+
+/* ----------------------------------------------------------------
+   RESPONSIVIDADE
+   Ajustes para telas menores (celular e tablet)
+---------------------------------------------------------------- */
+
+/* Telas com até 768px de largura (tablets e celulares) */
+@media (max-width: 768px) {
+
+  /* Título menor no cabeçalho */
+  .cabecalho-titulo {
+    font-size: 1.5rem;
+    letter-spacing: 4px;
+  }
+
+  /* Os três cards de "sobre" viram uma coluna só */
+  .sobre-grade {
+    grid-template-columns: 1fr;
+  }
+
+  /* Os cards de participantes ficam empilhados */
+  .participantes-grade {
+    flex-direction: column;
+    align-items: center;
+  }
+}
